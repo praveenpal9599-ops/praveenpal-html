@@ -5,3 +5,9 @@ dist/
 .env
 .env.local
 artifacts/
+
+# Local backups and OS files (not part of the site)
+_backup_before_portfolio/
+Claude outputs/
+.DS_Store
+**/.DS_Store

@@ -1,0 +1,11 @@
+node_modules
+dist
+.git
+.DS_Store
+**/.DS_Store
+_backup_before_portfolio
+Claude outputs
+artifacts
+*.tsbuildinfo
+.env
+.env.local
